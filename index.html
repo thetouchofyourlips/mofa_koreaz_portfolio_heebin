@@ -7,29 +7,24 @@
     
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
-
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
     <style>
-        /* 기본 설정 (전체 폰트 프리텐다드 적용) */
         body { 
             font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif; 
             word-break: keep-all; 
             scroll-behavior: smooth; 
         }
         
-        /* 레퍼런스 기반 컬러 팔레트 */
         :root {
-            --trad-cream: #FDFBF6; /* 한지 배경색 */
-            --trad-gold: #C29F60;  /* 텍스트 골드 */
-            --trad-red: #D24A3B;   /* 매듭/띠 레드 */
-            --trad-blue: #2A5A7D;  /* 패턴 네이비 블루 */
+            --trad-cream: #FDFBF6; 
+            --trad-gold: #C29F60;  
+            --trad-red: #D24A3B;   
+            --trad-blue: #2A5A7D;  
             --trad-blue-dark: #1A365D;
         }
 
-        /* 커스텀 유틸리티 클래스 */
         .text-gold { color: var(--trad-gold); }
         .bg-gold { background-color: var(--trad-gold); }
         .text-red-trad { color: var(--trad-red); }
@@ -37,24 +32,20 @@
         .text-blue-trad { color: var(--trad-blue-dark); }
         .bg-blue-trad { background-color: var(--trad-blue-dark); }
         
-        /* 한지 노이즈 질감 (가독성을 해치지 않게 아주 옅게) */
         .bg-hanji {
             background-color: var(--trad-cream);
             background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
         }
 
-        /* 전통 격자 패턴 (섹션 배경용) */
         .bg-trad-pattern {
             background-color: var(--trad-blue-dark);
             background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C29F60' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
         }
 
-        /* 텍스트 강조 밑줄 포인트 */
         .highlight-gold {
             background: linear-gradient(to top, rgba(194, 159, 96, 0.3) 30%, transparent 30%);
         }
 
-        /* 슬라이드 점(Pagination) 색상을 포트폴리오 톤(골드)에 맞춤 */
         .swiper-pagination-bullet-active { 
             background: var(--trad-gold) !important; 
         }
@@ -69,15 +60,15 @@
             </div>
             <div class="hidden md:flex space-x-10 text-sm font-semibold text-slate-500 tracking-wide">
                 <a href="#intro" class="hover:text-red-trad transition">Intro</a>
-                <a href="#competence" class="hover:text-red-trad transition">Competence</a>
-                <a href="#strategy" class="hover:text-red-trad transition">Strategy & Data</a>
-                <a href="#vision" class="hover:text-red-trad transition">Vision</a>
+                <a href="#experience" class="hover:text-red-trad transition">Experience</a>
+                <a href="#value" class="hover:text-red-trad transition">Value</a>
+                <a href="#archive" class="hover:text-red-trad transition">Archive</a>
+                <a href="#contact" class="hover:text-red-trad transition">Contact</a>
             </div>
         </div>
     </nav>
 
     <header id="intro" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-hanji">
-        
         <div class="absolute right-12 top-0 flex flex-col items-center opacity-80 hidden lg:flex" data-aos="fade-down" data-aos-duration="1500">
             <div class="w-12 h-24 bg-red-trad relative overflow-hidden flex flex-col justify-between p-1">
                 <div class="w-full h-[1px] bg-white/40 my-1"></div>
@@ -97,8 +88,7 @@
             <div class="md:col-span-8" data-aos="fade-right">
                 <div class="flex items-center gap-3 mb-6">
                     <span class="block w-8 h-[2px] bg-red-trad"></span>
-                    <span class="text-red-trad font-bold text-sm tracking-widest uppercase"> 2026 MOFA KOREAZ Supporter Portfolio 
-                    </span>
+                    <span class="text-red-trad font-bold text-sm tracking-widest uppercase">2026 MOFA KOREAZ Supporter Portfolio</span>
                 </div>
                 
                 <h1 class="text-5xl md:text-7xl font-black text-blue-trad leading-[1.15] mb-8 tracking-tight">
@@ -114,14 +104,13 @@
                 </p>
             </div>
 
-       <div style="min-width: 350px; max-width: 450px; width: 100%; margin: 2rem auto 0 auto; display: flex; justify-content: center;">
-            <img src="./profile.jpg" 
-                 alt="박희빈 프로필" 
-                 style="width: 100%; height: 500px; object-fit: cover; object-position: center top; border-radius: 24px; box-shadow: 0px 15px 35px rgba(0,0,0,0.2); display: block;">
+            <div style="min-width: 350px; max-width: 450px; width: 100%; margin: 2rem auto 0 auto; display: flex; justify-content: center;">
+                <img src="./profile.jpg" alt="박희빈 프로필" style="width: 100%; height: 500px; object-fit: cover; object-position: center top; border-radius: 24px; box-shadow: 0px 15px 35px rgba(0,0,0,0.2); display: block;">
+            </div>
         </div>
     </header>
 
-    <section id="competence" class="py-32 bg-white relative">
+    <section id="experience" class="py-32 bg-white relative">
         <div class="max-w-7xl mx-auto px-6">
             <div class="mb-20 flex flex-col md:flex-row md:items-end justify-between border-b-2 border-slate-100 pb-8" data-aos="fade-up">
                 <div>
@@ -131,381 +120,361 @@
                 <div class="text-gold font-bold text-sm tracking-widest uppercase mt-4 md:mt-0">Field Experience</div>
             </div>
 
-<div class="space-y-48">
-
-    <div class="grid md:grid-cols-12 gap-12 items-center" data-aos="fade-up">
-        <div class="md:col-span-5 order-2 md:order-1">
-            <div class="border border-gold/20 p-2 bg-white shadow-lg">
-                <div class="aspect-[4/3] relative group">
-                    <div id="slider-1" class="flex w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden" style="scrollbar-width: none; -ms-overflow-style: none;">
-                        
-                        <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden">
-                            <img src="therose1.jpeg" alt="더로즈 통역 1" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
+            <div class="space-y-48">
+                <div class="grid md:grid-cols-12 gap-12 items-center" data-aos="fade-up">
+                    <div class="md:col-span-5 order-2 md:order-1">
+                        <div class="border border-gold/20 p-2 bg-white shadow-lg">
+                            <div class="aspect-[4/3] relative group">
+                                <div id="slider-1" class="flex w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden" style="scrollbar-width: none; -ms-overflow-style: none;">
+                                    <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden"><img src="therose1.jpeg" alt="더로즈 통역 1" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden"><img src="therose2.jpeg" alt="더로즈 통역 2" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden"><img src="therose3.jpeg" alt="더로즈 통역 3" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden"><img src="therose4.jpg" alt="더로즈 통역 4" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden"><img src="therose5.jpg" alt="더로즈 통역 5" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                </div>
+                                <button onclick="document.getElementById('slider-1').scrollBy({left: -document.getElementById('slider-1').clientWidth, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❮</button>
+                                <button onclick="document.getElementById('slider-1').scrollBy({left: document.getElementById('slider-1').clientWidth, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❯</button>
+                            </div>
                         </div>
-                        
-                        <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden">
-                            <img src="therose2.jpeg" alt="더로즈 통역 2" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-                        
-                        <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden">
-                            <img src="therose3.jpeg" alt="더로즈 통역 3" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-
-                        <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden">
-                            <img src="therose4.jpg" alt="더로즈 통역 4" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-
-                        <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden">
-                            <img src="therose5.jpg" alt="더로즈 통역 5" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-
                     </div>
                     
-                    <button onclick="document.getElementById('slider-1').scrollBy({left: -document.getElementById('slider-1').clientWidth, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❮</button>
-                    <button onclick="document.getElementById('slider-1').scrollBy({left: document.getElementById('slider-1').clientWidth, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❯</button>
+                    <div class="md:col-span-7 order-1 md:order-2">
+                        <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">01 / INTERPRETATION</span>
+                        <h3 class="text-3xl font-bold text-blue-trad mb-6 leading-tight">글로벌 아티스트 현장 통역 :<br>언어를 넘어선 문화의 공감</h3>
+                        <p class="text-lg text-slate-600 leading-loose mb-6">
+                            한국 문화 소통의 중심에 있다는 단단한 자신감으로 글로벌 밴드 '더로즈'와 세계적인 'DJ Alan Walker'의 시스템팀 통역을 완수했습니다. 현장에서 한국인보다 외국인 팬이 더 많은 것을 직접 목격하며 <strong>전 세계인의 강력한 K-컬처 니즈</strong>를 생생하게 체감했습니다.
+                        </p>
+                        <blockquote class="border-l-4 border-gold pl-4 py-2 text-slate-500 italic">
+                            "정확한 언어 전달을 넘어, 아티스트와 팬 사이의 교류를 위해 저만의 언어로 세계와 문화를 잇는 특별한 경험이었습니다."
+                        </blockquote>
+                    </div>
                 </div>
-            </div>
-        </div>
-        
-        <div class="md:col-span-7 order-1 md:order-2">
-            <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">01 / INTERPRETATION</span>
-            <h3 class="text-3xl font-bold text-blue-trad mb-6 leading-tight"> 글로벌 아티스트 현장 통역 :<br>언어를 넘어선 문화의 공감</h3>
-            <p class="text-lg text-slate-600 leading-loose mb-6">
-                한국 문화 소통의 중심에 있다는 단단한 자신감으로 글로벌 밴드 '더로즈'와 세계적인 'DJ Alan Walker'의 시스템팀 통역을 완수했습니다. 현장에서 한국인보다 외국인 팬이 더 많은 것을 직접 목격하며 <strong>전 세계인의 강력한 K-컬처 니즈</strong>를 생생하게 체감했습니다.
-            </p>
-            <blockquote class="border-l-4 border-gold pl-4 py-2 text-slate-500 italic">
-                "정확한 언어 전달을 넘어, 아티스트와 팬 사이의 교류를 위해 저만의 언어로 세계와 문화를 잇는 특별한 경험이었습니다."
-            </blockquote>
-        </div>
-    </div>
 
-    <div class="grid md:grid-cols-12 gap-12 items-center" data-aos="fade-up">
-        
-        <div class="md:col-span-7">
-            <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">02 / JOURNALISM & DIPLOMACY</span>
-            <h3 class="text-3xl font-bold text-blue-trad mb-6 leading-tight">프랑스 파리 한국문화원 취재 :<br>현지에서 목격한 K-웨이브의 확장</h3>
-            <p class="text-lg text-slate-600 leading-loose mb-6">
-                해외필드에서의 한국 문화 소비에 대한 호기심을 바탕으로 장학금과 사비를 모아 직접 파리로 떠나는 실행력을 발휘했습니다. 현지 한국문화원에서 인터뷰를 기획하고 진행하며, <strong>한국 문화가 단순한 트렌드를 넘어 역사와 요리, 라이프스타일 전반으로 확장</strong>되고 있는 수용 방식을 깊이 있게 분석했습니다.
-            </p>
-            <ul class="space-y-3 text-slate-600 font-medium">
-                <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold rounded-full"></span> 현지인 대상 심층 인터뷰 기획 및 진행</li>
-                <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold rounded-full"></span> 공공외교 채널로서의 문화원 역할 분석 리포트 작성</li>
-            </ul>
-        </div>
-        
-        <div class="md:col-span-5 relative">
-            <div class="absolute -top-5 -right-5 w-20 h-20 bg-red-trad text-white rounded-full flex items-center justify-center font-bold rotate-12 z-10 text-center text-xs shadow-lg leading-tight">
-                Paris<br>Report
-            </div>
-            <div class="border border-gold/20 p-2 bg-white shadow-lg relative z-0">
-                <div class="aspect-[4/3] relative group">
-                    <div id="slider-2" class="flex w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden" style="scrollbar-width: none; -ms-overflow-style: none;">
-                        
-                        <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden">
-                            <img src="paris1.jpeg" alt="파리 취재 1" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-                        
-                        <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden">
-                            <img src="paris2.jpeg" alt="파리 취재 2" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-                        
-                        <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden">
-                            <img src="paris3.jpeg" alt="파리 취재 3" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-
-                        <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden">
-                            <img src="paris4.jpeg" alt="파리 취재 4" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; border: none; margin: 0; padding: 0;">
-                        </div>
-
+                <div class="grid md:grid-cols-12 gap-12 items-center" data-aos="fade-up">
+                    <div class="md:col-span-7">
+                        <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">02 / JOURNALISM & DIPLOMACY</span>
+                        <h3 class="text-3xl font-bold text-blue-trad mb-6 leading-tight">프랑스 파리 한국문화원 취재 :<br>현지에서 목격한 K-웨이브의 확장</h3>
+                        <p class="text-lg text-slate-600 leading-loose mb-6">
+                            해외필드에서의 한국 문화 소비에 대한 호기심을 바탕으로 장학금과 사비를 모아 직접 파리로 떠나는 실행력을 발휘했습니다. 현지 한국문화원에서 인터뷰를 기획하고 진행하며, <strong>한국 문화가 단순한 트렌드를 넘어 역사와 요리, 라이프스타일 전반으로 확장</strong>되고 있는 수용 방식을 깊이 있게 분석했습니다.
+                        </p>
+                        <ul class="space-y-3 text-slate-600 font-medium">
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold rounded-full"></span> 현지인 대상 심층 인터뷰 기획 및 진행</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold rounded-full"></span> 공공외교 채널로서의 문화원 역할 분석 리포트 작성</li>
+                        </ul>
                     </div>
                     
-                    <button onclick="document.getElementById('slider-2').scrollBy({left: -document.getElementById('slider-2').clientWidth, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❮</button>
-                    <button onclick="document.getElementById('slider-2').scrollBy({left: document.getElementById('slider-2').clientWidth, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❯</button>
+                    <div class="md:col-span-5 relative">
+                        <div class="absolute -top-5 -right-5 w-20 h-20 bg-red-trad text-white rounded-full flex items-center justify-center font-bold rotate-12 z-10 text-center text-xs shadow-lg leading-tight">Paris<br>Report</div>
+                        <div class="border border-gold/20 p-2 bg-white shadow-lg relative z-0">
+                            <div class="aspect-[4/3] relative group">
+                                <div id="slider-2" class="flex w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden" style="scrollbar-width: none; -ms-overflow-style: none;">
+                                    <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden"><img src="paris1.jpeg" alt="파리 취재 1" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden"><img src="paris2.jpeg" alt="파리 취재 2" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden"><img src="paris3.jpeg" alt="파리 취재 3" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden"><img src="paris4.jpeg" alt="파리 취재 4" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                </div>
+                                <button onclick="document.getElementById('slider-2').scrollBy({left: -document.getElementById('slider-2').clientWidth, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❮</button>
+                                <button onclick="document.getElementById('slider-2').scrollBy({left: document.getElementById('slider-2').clientWidth, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❯</button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </div>
-    </div>
 
-   <div class="grid md:grid-cols-12 gap-12 items-center" data-aos="fade-up">
-        
-        <div class="md:col-span-5 order-2 md:order-1 relative">
-            <div class="absolute -top-5 -left-5 w-24 h-24 bg-blue-trad text-white rounded-full flex items-center justify-center font-bold -rotate-12 z-10 text-center text-xs shadow-lg border-2 border-white">
-                Global<br>Leader
-            </div>
-            <div class="border border-gold/20 p-2 bg-white shadow-lg relative z-0">
-                <div class="aspect-[4/3] relative group">
-                    <div id="slider-3" class="flex w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden" style="scrollbar-width: none; -ms-overflow-style: none;">
-                        
-                        <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden">
-                            <img src="oulami1.jpeg" alt="어우라미 1" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
+                <div class="grid md:grid-cols-12 gap-12 items-center" data-aos="fade-up">
+                    <div class="md:col-span-5 order-2 md:order-1 relative">
+                        <div class="absolute -top-5 -left-5 w-24 h-24 bg-blue-trad text-white rounded-full flex items-center justify-center font-bold -rotate-12 z-10 text-center text-xs shadow-lg border-2 border-white">Global<br>Leader</div>
+                        <div class="border border-gold/20 p-2 bg-white shadow-lg relative z-0">
+                            <div class="aspect-[4/3] relative group">
+                                <div id="slider-3" class="flex w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden" style="scrollbar-width: none; -ms-overflow-style: none;">
+                                    <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden"><img src="oulami1.jpeg" alt="어우라미 1" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden"><img src="oulami2.jpeg" alt="어우라미 2" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden"><img src="oulami3.jpeg" alt="어우라미 3" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden"><img src="oulami4.jpeg" alt="어우라미 4" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden"><img src="oulami5.jpeg" alt="어우라미 5" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden"><img src="oulami6.jpeg" alt="어우라미 6" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                    <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden"><img src="oulami7.jpg" alt="어우라미 7" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;"></div>
+                                </div>
+                                <button onclick="document.getElementById('slider-3').scrollBy({left: -document.getElementById('slider-3').clientWidth, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❮</button>
+                                <button onclick="document.getElementById('slider-3').scrollBy({left: document.getElementById('slider-3').clientWidth, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❯</button>
+                            </div>
                         </div>
-                        <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden">
-                            <img src="oulami2.jpeg" alt="어우라미 2" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
-                        </div>
-                        <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden">
-                            <img src="oulami3.jpeg" alt="어우라미 3" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
-                        </div>
-                        <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden">
-                            <img src="oulami4.jpeg" alt="어우라미 4" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
-                        </div>
-                        <div class="flex-none w-full h-full snap-center bg-slate-200 flex items-center justify-center overflow-hidden">
-                            <img src="oulami5.jpeg" alt="어우라미 5" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
-                        </div>
-                        <div class="flex-none w-full h-full snap-center bg-slate-300 flex items-center justify-center overflow-hidden">
-                            <img src="oulami6.jpeg" alt="어우라미 6" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
-                        </div>
-                        <div class="flex-none w-full h-full snap-center bg-slate-100 flex items-center justify-center overflow-hidden">
-                            <img src="oulami7.jpg" alt="어우라미 7" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
-                        </div>
-
                     </div>
                     
-                    <button onclick="document.getElementById('slider-3').scrollBy({left: -document.getElementById('slider-3').clientWidth, behavior: 'smooth'})" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❮</button>
-                    <button onclick="document.getElementById('slider-3').scrollBy({left: document.getElementById('slider-3').clientWidth, behavior: 'smooth'})" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 text-blue-trad w-8 h-8 rounded-full shadow flex items-center justify-center opacity-0 group-hover:opacity-100 transition z-10 font-bold">❯</button>
+                    <div class="md:col-span-7 order-1 md:order-2">
+                        <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">03 / CULTURAL LEADERSHIP</span>
+                        <h3 class="text-3xl font-bold text-blue-trad mb-6 leading-tight">국제교류학생서포터즈 'OULAMI' 회장직 :<br>외국인 교환학생들을 위한 행사 기획 및 진행</h3>
+                        <p class="text-lg text-slate-600 leading-loose mb-6">
+                            명지대학교 국제교류처 산하 국제교류학생서포터즈 '어우라미'의 회장으로서 외국인 학생들의 적응을 돕고 한국 문화 체험 행사를 총괄 기획하고 있습니다. 직접 땀 흘리며 교감하는 '태권도 데이'부터, K-콘텐츠에서 착안한 '전통 탈 색칠 예술 테라피'까지 <strong>언어의 장벽을 낮춘 감각적인 문화 교류</strong>를 이끌어왔습니다.
+                        </p>
+                        <p class="text-lg text-slate-600 leading-loose mb-6">
+                            최근에는 한류 열풍의 중심인 '오징어 게임'을 모티브로 참여형 액티비티를 기획했습니다. 낯선 한국의 전통 놀이를 외국인 학생들이 직관적으로 이해하고 즐길 수 있도록, 영상팀과 소통 협럭하여 <strong>다양한 AI 기능을 활용한 룰 설명 영상과 제작물</strong>을 통해 몰입도를 극대화했습니다.
+                        </p>
+                        <div class="bg-[#FDFBF6] border-l-4 border-gold p-5 mb-6 shadow-sm">
+                            <p class="text-slate-700 font-medium leading-relaxed">
+                                "이외에도 다양한 국가에서 온 교환학생들과 교내 재학생들의 연결을 위한 다양한 교내 활동들을 진행하였습니다. 현재 교내 다수 매체와의 협업. 더 나아가, 취재와 인터뷰를 앞두고 있습니다."
+                            </p>
+                        </div>
+                        <ul class="space-y-3 text-slate-600 font-medium">
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-red-trad rounded-full"></span> 외국인 교환/방문학생 대상 맞춤형 로컬라이징 오프라인 행사 총괄</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-red-trad rounded-full"></span> 트렌드(K-콘텐츠)와 신기술(AI 미디어)을 결합한 콘텐츠 제작 능력 및 실행력</li>
+                        </ul>
+                    </div>
                 </div>
-            </div>
-        </div>
-        
-        <div class="md:col-span-7 order-1 md:order-2">
-            <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">03 / CULTURAL LEADERSHIP</span>
-            <h3 class="text-3xl font-bold text-blue-trad mb-6 leading-tight"> 국제교류학생서포터즈 'OULAMI' 회장직 :<br> 외국인 교환학생들을 위한 행사 기획 및 진행 </h3>
-            
-            <p class="text-lg text-slate-600 leading-loose mb-6">
-                명지대학교 국제교류처 산하 국제교류학생서포터즈 '어우라미'의 회장으로서 외국인 학생들의 적응을 돕고 한국 문화 체험 행사를 총괄 기획하고 있습니다. 직접 땀 흘리며 교감하는 '태권도 데이'부터, K-콘텐츠에서 착안한 '전통 탈 색칠 예술 테라피'까지 <strong>언어의 장벽을 낮춘 감각적인 문화 교류</strong>를 이끌어왔습니다.
-            </p>
-            
-            <p class="text-lg text-slate-600 leading-loose mb-6">
-                최근에는 한류 열풍의 중심인 '오징어 게임'을 모티브로 참여형 액티비티를 기획했습니다. 낯선 한국의 전통 놀이를 외국인 학생들이 직관적으로 이해하고 즐길 수 있도록, 영상팀과 소통 협럭하여 <strong>다양한 AI 기능을 활용한 룰 설명 영상과 제작물</strong>을 통해 몰입도를 극대화했습니다.
-            </p>
-            
-            <div class="bg-[#FDFBF6] border-l-4 border-gold p-5 mb-6 shadow-sm">
-                <p class="text-slate-700 font-medium leading-relaxed">
-                    "이외에도 다양한 국가에서 온 교환학생들과 교내 재학생들의 연결을 위한 다양한 교내 활동들을 진행하였습니다. 현재 교내 다수 매체와의 협업. 더 나아가, 취재와 인터뷰를 앞두고 있습니다."
-                </p>
-            </div>
-            
-            <ul class="space-y-3 text-slate-600 font-medium">
-                <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-red-trad rounded-full"></span> 외국인 교환/방문학생 대상 맞춤형 로컬라이징 오프라인 행사 총괄</li>
-                <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-red-trad rounded-full"></span> 트렌드(K-콘텐츠)와 신기술(AI 미디어)을 결합한 콘텐츠 제작 능력 및 실행력</li>
-            </ul>
-        </div>
-    </div>
 
-    <div class="grid md:grid-cols-2 gap-12 items-start pt-16 border-t border-slate-200" data-aos="fade-up">
-        <div>
-            <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">04 / GLOBAL SUPPORT</span>
-            <h3 class="text-2xl font-bold text-blue-trad mb-4 leading-tight">TOPIK 현장요원 :<br>지구 반대편에서 온 한국어의 열기</h3>
-            <p class="text-slate-600 leading-loose">
-                외국인 수험생들을 대상으로 여권 대조 및 수험표 안내를 담당하는 TOPIK(한국어능력시험) 현장요원으로 근무했습니다. 특히 마다가스카르와 같은 먼 국가에서도 한국어의 매력을 느끼고 시험을 치르러 온 학생들을 직접 마주하며, 한국 문화가 전 세계로 뻗어 있다는 자부심과 공공외교의 중요성을 체감했습니다.
-            </p>
-        </div>
-        
-        <div>
-            <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">05 / LANGUAGE MENTORING</span>
-            <h3 class="text-2xl font-bold text-blue-trad mb-4 leading-tight">외국인 교환학생 한국어 멘토링 :<br>언어 교정을 넘어선 문화적 교감</h3>
-            <p class="text-slate-600 leading-loose">
-                교내 대만 교환학생을 대상으로 한국어 멘토링을 진행했습니다. 단순한 발음 및 문법 교정에 그치지 않고, 한국의 관광지와 양국의 역사적 유사성까지 깊이 있게 나누었습니다. 서로의 문화를 공유하고 공감대를 형성하며, 언어 교육이 또한 진정한 민간 외교로 이어질 수 있음을 깨달은 소중한 경험입니다.
-            </p>
-        </div>
-    </div>
-
-</div>
-
+                <div class="grid md:grid-cols-2 gap-12 items-start pt-16 border-t border-slate-200" data-aos="fade-up">
+                    <div>
+                        <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">04 / GLOBAL SUPPORT</span>
+                        <h3 class="text-2xl font-bold text-blue-trad mb-4 leading-tight">TOPIK 현장요원 :<br>지구 반대편에서 온 한국어의 열기</h3>
+                        <p class="text-slate-600 leading-loose">
+                            외국인 수험생들을 대상으로 여권 대조 및 수험표 안내를 담당하는 TOPIK(한국어능력시험) 현장요원으로 근무했습니다. 특히 마다가스카르와 같은 먼 국가에서도 한국어의 매력을 느끼고 시험을 치르러 온 학생들을 직접 마주하며, 한국 문화가 전 세계로 뻗어 있다는 자부심과 공공외교의 중요성을 체감했습니다.
+                        </p>
+                    </div>
+                    <div>
+                        <span class="text-red-trad font-bold text-sm tracking-widest mb-3 block">05 / LANGUAGE MENTORING</span>
+                        <h3 class="text-2xl font-bold text-blue-trad mb-4 leading-tight">외국인 교환학생 한국어 멘토링 :<br>언어 교정을 넘어선 문화적 교감</h3>
+                        <p class="text-slate-600 leading-loose">
+                            교내 대만 교환학생을 대상으로 한국어 멘토링을 진행했습니다. 단순한 발음 및 문법 교정에 그치지 않고, 한국의 관광지와 양국의 역사적 유사성까지 깊이 있게 나누었습니다. 서로의 문화를 공유하고 공감대를 형성하며, 언어 교육이 또한 진정한 민간 외교로 이어질 수 있음을 깨달은 소중한 경험입니다.
+                        </p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-<section class="py-24 bg-blue-trad relative overflow-hidden">
+
+    <section id="value" class="py-24 bg-blue-trad relative overflow-hidden">
         <div class="absolute inset-0 opacity-10 bg-trad-pattern"></div>
-        
         <div class="max-w-7xl mx-auto px-6 relative z-10">
             <div class="text-center mb-16" data-aos="fade-up">
                 <span class="text-gold font-bold text-sm tracking-[0.3em] uppercase mb-3 block">My Identity</span>
                 <h2 class="text-3xl md:text-4xl font-bold text-white tracking-tight">박희빈이 지향하는 세 가지 가치</h2>
             </div>
-
             <div class="grid md:grid-cols-3 gap-12">
                 <div class="text-center group" data-aos="fade-up" data-aos-delay="100">
                     <div class="w-20 h-20 bg-white/10 border border-gold/30 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-gold transition-all duration-500">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-gold group-hover:text-blue-trad transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-gold group-hover:text-blue-trad transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
                     </div>
                     <h3 class="text-xl font-bold text-gold mb-4 uppercase tracking-widest">Data</h3>
-                    <p class="text-blue-50/70 leading-relaxed font-light">
-                        다양한 경험에서 비롯된 <span class="text-white font-medium italic">데이터 분석</span>을 통해<br>타겟의 니즈를 파악하고 성과를 예측합니다.
-                    </p>
+                    <p class="text-blue-50/70 leading-relaxed font-light">다양한 경험에서 비롯된 <span class="text-white font-medium italic">데이터 분석</span>을 통해<br>타겟의 니즈를 파악하고 성과를 예측합니다.</p>
                 </div>
-
                 <div class="text-center group" data-aos="fade-up" data-aos-delay="200">
                     <div class="w-20 h-20 bg-white/10 border border-gold/30 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-gold transition-all duration-500">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-gold group-hover:text-blue-trad transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-gold group-hover:text-blue-trad transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
                     </div>
                     <h3 class="text-xl font-bold text-gold mb-4 uppercase tracking-widest">Culture</h3>
-                    <p class="text-blue-50/70 leading-relaxed font-light">
-                        한국적인 가치를 현대적 문법으로 재해석하여<br>글로벌 시장이 공감할 수 있는 <span class="text-white font-medium italic">문화적 접점</span>을 만듭니다.
-                    </p>
+                    <p class="text-blue-50/70 leading-relaxed font-light">한국적인 가치를 현대적 문법으로 재해석하여<br>글로벌 시장이 공감할 수 있는 <span class="text-white font-medium italic">문화적 접점</span>을 만듭니다.</p>
                 </div>
-
                 <div class="text-center group" data-aos="fade-up" data-aos-delay="300">
                     <div class="w-20 h-20 bg-white/10 border border-gold/30 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-gold transition-all duration-500">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-gold group-hover:text-blue-trad transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-gold group-hover:text-blue-trad transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg>
                     </div>
                     <h3 class="text-xl font-bold text-gold mb-4 uppercase tracking-widest">Communication</h3>
-                    <p class="text-blue-50/70 leading-relaxed font-light">
-                        언어를 넘어 진심을 잇는 <span class="text-white font-medium italic">공공외교적 소통</span>으로<br>함께 성장하는 파트너십을 구축합니다.
-                    </p>
+                    <p class="text-blue-50/70 leading-relaxed font-light">언어를 넘어 진심을 잇는 <span class="text-white font-medium italic">공공외교적 소통</span>으로<br>함께 성장하는 파트너십을 구축합니다.</p>
                 </div>
             </div>
         </div>
     </section>
-<section id="archive" class="py-32 bg-white relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-6">
-        
-        <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between border-b-2 border-slate-100 pb-8" data-aos="fade-up">
-            <div>
-                <h2 class="text-4xl font-black text-blue-trad tracking-tight mb-2">Content Archive</h2>
-                <p class="text-slate-500 font-medium">실제 38만 뷰와 5.7만 반응을 이끌어낸 전략적 콘텐츠 기록</p>
-            </div>
-            <div class="text-gold font-bold text-sm tracking-widest uppercase mt-4 md:mt-0">Instagram Posts</div>
-        </div>
 
-        <div class="mb-24" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="text-2xl font-bold text-blue-trad mb-8 flex items-center gap-3">
-                <span class="w-2 h-8 bg-red-trad inline-block rounded-sm"></span>
-                Main Campaigns (12 Posts)
-            </h3>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]">
-                    <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DMJKynnzbwq/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"><div style="padding:16px;"> <a href="https://www.instagram.com/p/DMJKynnzbwq/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank"> <div style=" display: flex; flex-direction: row; align-items: center;"> <div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"></div></div></div><div style="padding: 19% 0;"></div> <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top: 8px;"> <div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">Instagram에서 이 게시물 보기</div></div><div style="padding: 12.5% 0;"></div> <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;"><div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"></div> <div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"></div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"></div></div><div style="margin-left: 8px;"> <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"></div> <div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left: auto;"> <div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"></div> <div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"></div> <div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"></div></div></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;"></div></div></a><p style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;"><a href="https://www.instagram.com/p/DMJKynnzbwq/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;" target="_blank">명지대학교 재즈동아리 ‘𝐓𝐇𝐄 𝐂𝐀𝐓𝐒’(@thecats_mju)님의 공유 게시물</a></p></div></blockquote>
-<script async src="//www.instagram.com/embed.js"></script>
-                </div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-            </div>
-        </div>
-
-        <div data-aos="fade-up" data-aos-delay="200">
-            <h3 class="text-2xl font-bold text-blue-trad mb-8 flex items-center gap-3">
-                <span class="w-2 h-8 bg-gold inline-block rounded-sm"></span>
-                Short-form & Reels (6 Posts)
-            </h3>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-                <div class="border border-gold/30 bg-[#FDFBF6] p-4 shadow-lg min-h-[500px]"></div>
-            </div>
-        </div>
-        
-        <script async src="//www.instagram.com/embed.js"></script>
-    </div>
-</section>
-
-<section id="production" class="py-32 bg-[#FDFBF6] relative">
+    <section id="archive" class="py-32 bg-[#FDFBF6]">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between border-b-2 border-slate-200 pb-8" data-aos="fade-up">
-                <div>
-                    <h2 class="text-4xl font-black text-blue-trad tracking-tight mb-2">Video Production</h2>
-                    <p class="text-slate-500 font-medium">기획부터 편집까지, 타겟의 마음을 움직이는 영상 문법</p>
+            <div class="mb-32">
+                <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between border-b-2 border-slate-200 pb-8" data-aos="fade-up">
+                    <div>
+                        <h2 class="text-4xl font-black text-blue-trad tracking-tight mb-2">Visual Content</h2>
+                        <p class="text-slate-500 font-medium text-lg">브랜드의 정체성을 담아내는 감각적인 비주얼 아카이브</p>
+                    </div>
+                    <div class="text-red-trad font-bold text-sm tracking-widest uppercase mt-4 md:mt-0">Instagram Post</div>
                 </div>
-                <div class="text-red-trad font-bold text-sm tracking-widest uppercase mt-4 md:mt-0">Reels & Creative</div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DMJKynnzbwq/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DMJLVkFzY5K/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DMJKllrTHbt/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DOltwXBEokV/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DOltqwhEsh3/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DOltfh5ktqO/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DOTmPCGkkWS/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DOTmFQpEoHI/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DOTj2CYEok3/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DVq9PG3EgdX/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DVAn32vEcWM/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                    <div class="border border-slate-200 bg-white shadow-lg overflow-hidden rounded-lg aspect-[4/5]"><iframe src="https://www.instagram.com/p/DTL0s8qE2YE/embed/" class="w-full h-full" frameborder="0" scrolling="no"></iframe></div>
+                </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
-                    <div class="aspect-[9/16] bg-slate-100 relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80" alt="릴스 썸네일" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-center justify-center">
-                            <div class="w-12 h-12 border-2 border-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <span class="text-white text-xs font-bold">PLAY</span>
+            <hr class="border-slate-200 mb-32">
+
+            <div id="production" class="mb-32">
+                <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between border-b-2 border-slate-200 pb-8" data-aos="fade-up">
+                    <div>
+                        <h2 class="text-4xl font-black text-blue-trad tracking-tight mb-2">Video Production</h2>
+                        <p class="text-slate-500 font-medium text-lg">단일 영상 38만 뷰 기록, 타겟의 마음을 움직이는 숏폼 문법</p>
+                    </div>
+                    <div class="text-red-trad font-bold text-sm tracking-widest uppercase mt-4 md:mt-0">Reels & Creative</div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up">
+                        <div class="aspect-[9/16] bg-black relative">
+                            <iframe src="https://www.instagram.com/reel/DT2yZubEyWF/embed/" class="absolute inset-0 w-full h-full" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-blue-trad mb-1">국내 여행 꿀팁 영상</h4>
+                            <p class="text-xs text-slate-500">놀이공원 최저가 티켓 콘텐츠</p>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="aspect-[9/16] bg-black relative">
+                            <iframe src="https://www.instagram.com/reel/DEY00ffy25j/embed/" class="absolute inset-0 w-full h-full" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-blue-trad mb-1">해외 여행 코스 추천</h4>
+                            <p class="text-xs text-slate-500">감각적인 음악과 컷 편집</p>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="aspect-[9/16] bg-black relative">
+                            <iframe src="https://www.instagram.com/reel/DTJv4uzk5HS/embed/" class="absolute inset-0 w-full h-full" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-blue-trad mb-1">해외 여행 꿀팁 영상</h4>
+                            <p class="text-xs text-slate-500">브이로그 형식의 더빙 활용 숏폼</p>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up">
+                        <div class="aspect-[9/16] bg-black relative">
+                            <iframe src="https://www.instagram.com/reel/DPLsWSXEicu/embed/" class="absolute inset-0 w-full h-full" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-blue-trad mb-1">행사 현장 스케치 영상</h4>
+                            <p class="text-xs text-slate-500">최신 SNS 트렌드 반영 편집 기법 활용</p>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="aspect-[9/16] bg-black relative">
+                            <iframe src="https://www.instagram.com/reel/DOoEKUikszz/embed/" class="absolute inset-0 w-full h-full" frameborder="0" scrolling="no"></iframe>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-blue-trad mb-1">행사 참여 홍보용 영상</h4>
+                            <p class="text-xs text-slate-500">AI 이미지 편집 및 리듬 활용 제작</p>
+                        </div>
+                    </div>
+
+                    <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="aspect-[9/16] bg-black relative">
+                            <video src="shorts_video.mp4" class="absolute inset-0 w-full h-full object-cover" controls preload="metadata"></video>
+                        </div>
+                        <div class="p-5">
+                            <h4 class="font-bold text-blue-trad mb-1"> 대외활동 자기PR 영상</h4>
+                            <p class="text-xs text-slate-500"> 핵심 키워드와 스토리텔링 방식의 편집기법 활용 </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-slate-200 mb-32">
+
+            <div id="youtube-long">
+                <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between border-b-2 border-slate-200 pb-8" data-aos="fade-up">
+                    <div>
+                        <h2 class="text-4xl font-black text-blue-trad tracking-tight mb-2">YouTube Archive</h2>
+                        <p class="text-slate-500 font-medium text-lg">기획부터 편집까지, 일상의 기록을 넘어선 브랜딩 콘텐츠</p>
+                    </div>
+                    <div class="text-red-trad font-bold text-sm tracking-widest uppercase mt-4 md:mt-0">Vlog & Branding</div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center" data-aos="fade-up">
+                    <div class="lg:col-span-8">
+                        <div class="relative pt-[56.25%] bg-black rounded-xl overflow-hidden shadow-2xl">
+                            <iframe src="https://www.youtube.com/embed/_9TWwKNDxSs" class="absolute inset-0 w-full h-full" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-4 space-y-6">
+                        <div>
+                            <span class="inline-block bg-red-trad text-white text-[10px] px-3 py-1 font-bold rounded-full mb-4">VLOG</span>
+                            <h3 class="text-2xl font-bold text-blue-trad mb-6 leading-tight">대학 생활의 기록:<br>Campus Life VLOG</h3>
+                            <div class="text-slate-600 text-sm leading-relaxed space-y-5">
+                                <p>단순한 일상의 나열이 아닌, <strong>수험생 시절 궁금했던 정보들을 재학생의 시선</strong>으로 담아낸 브랜딩 콘텐츠입니다.</p>
+                                <p><span class="text-blue-trad font-bold">● 포인트 :</span> 스토리텔링 중심의 편집과 감각적인 자막 작업을 통해 시청자와의 <strong>깊은 공감대를 형성</strong>하는 데 집중했습니다.</p>
+                                <p><span class="text-blue-trad font-bold">● 성과 :</span> 정보 수요가 높은 시기를 전략적으로 공략해 <strong>알고리즘의 선택</strong>을 받았으며, 매년 해당 시즌마다 <strong>조회수가 꾸준히 우상향</strong>하는 고효율 콘텐츠로 자리 잡았습니다.</p>
                             </div>
                         </div>
-                        <div class="absolute top-4 left-4 bg-red-trad text-white text-[10px] px-2 py-1 font-bold tracking-tighter">HOT 388K</div>
-                    </div>
-                    <div class="p-5">
-                        <h4 class="font-bold text-blue-trad mb-2 line-clamp-1">K-컬처 공감 릴스</h4>
-                        <p class="text-xs text-slate-500 leading-relaxed line-clamp-2">외국인 유학생들의 시선에서 풀어낸 한국 문화 적응기 기획 및 편집</p>
-                    </div>
-                </div>
-
-                <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
-                    <div class="aspect-[9/16] bg-slate-100 relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&q=80" alt="브이로그 썸네일" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-center justify-center">
-                            <div class="w-12 h-12 border-2 border-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <span class="text-white text-xs font-bold">PLAY</span>
-                            </div>
+                        <div class="pt-4">
+                            <a href="https://www.youtube.com/@dear.nomadbin" target="_blank" class="inline-flex items-center gap-2 text-red-trad font-bold hover:gap-4 transition-all duration-300">YouTube 채널 구경하기 <span>→</span></a>
                         </div>
                     </div>
-                    <div class="p-5">
-                        <h4 class="font-bold text-blue-trad mb-2 line-clamp-1">벚꽃연금 브이로그</h4>
-                        <p class="text-xs text-slate-500 leading-relaxed line-clamp-2">감성적인 톤앤매너로 제작된 교내 행사 홍보 영상</p>
-                    </div>
                 </div>
-
-                <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
-                    <div class="aspect-[9/16] bg-slate-100 relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1492691523567-6170f0295dbd?auto=format&fit=crop&q=80" alt="홍보 영상 썸네일" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-center justify-center">
-                            <div class="w-12 h-12 border-2 border-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                <span class="text-white text-xs font-bold">PLAY</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-5">
-                        <h4 class="font-bold text-blue-trad mb-2 line-clamp-1">AI 룰 설명 가이드</h4>
-                        <p class="text-xs text-slate-500 leading-relaxed line-clamp-2">생성형 AI를 활용한 혁신적인 전통 놀이 튜토리얼 제작</p>
-                    </div>
-                </div>
-
-                <div class="group bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
-                    <div class="aspect-[9/16] bg-slate-100 relative overflow-hidden">
-                        <div class="w-full h-full flex flex-col items-center justify-center text-slate-300 border-2 border-dashed border-slate-200 p-6 text-center">
-                            <span class="text-3xl mb-2">+</span>
-                            <span class="text-xs">다음 프로젝트<br>준비 중</span>
-                        </div>
-                    </div>
-                    <div class="p-5">
-                        <h4 class="font-bold text-slate-300 mb-2">Coming Soon</h4>
-                        <p class="text-xs text-slate-300 leading-relaxed">새로운 콘텐츠 전략을 구상하고 있습니다.</p>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
-<footer id="vision" class="py-20 bg-blue-trad text-center">
+    <section id="contact" class="py-32 bg-blue-trad text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="mb-20" data-aos="fade-up">
+                <h2 class="text-4xl font-black tracking-tight mb-4">Get in Touch</h2>
+                <p class="text-slate-300 font-medium text-lg">새로운 프로젝트와 협업 제안은 언제나 환영합니다.</p>
+                <div class="w-12 h-1 bg-red-trad mx-auto mt-8"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" data-aos="fade-up" data-aos-delay="100">
+                <a href="mailto:heebin0407@mju.ac.kr" class="group p-8 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/10 hover:border-red-trad transition-all duration-300 shadow-xl">
+                    <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-2xl">✉️</span>
+                    </div>
+                    <h4 class="font-bold text-white mb-2">Email</h4>
+                    <p class="text-[13px] text-slate-400 break-all">heebin0407@mju.ac.kr</p>
+                </a>
+                <a href="https://www.instagram.com/thetouchofyourlips/" target="_blank" class="group p-8 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/10 hover:border-red-trad transition-all duration-300 shadow-xl">
+                    <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-2xl">👤</span>
+                    </div>
+                    <h4 class="font-bold text-white mb-2">Personal Life</h4>
+                    <p class="text-[13px] text-slate-400">@thetouchofyourlips</p>
+                </a>
+                <a href="https://www.instagram.com/dear.nomad.bin/" target="_blank" class="group p-8 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/10 hover:border-red-trad transition-all duration-300 shadow-xl">
+                    <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-2xl">✈️</span>
+                    </div>
+                    <h4 class="font-bold text-white mb-2">Travel Archive</h4>
+                    <p class="text-[13px] text-slate-400">@dear.nomad.bin</p>
+                </a>
+                <a href="https://www.youtube.com/@dear.nomadbin" target="_blank" class="group p-8 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/10 hover:border-red-trad transition-all duration-300 shadow-xl">
+                    <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-2xl">🎥</span>
+                    </div>
+                    <h4 class="font-bold text-white mb-2">YouTube</h4>
+                    <p class="text-[13px] text-slate-400">@dear.nomadbin</p>
+                </a>
+            </div>
+        </div>
     </section>
-<footer id="vision" class="py-20 bg-blue-trad text-center">
-    <footer id="vision" class="py-20 bg-blue-trad text-center">
+
+    <footer id="vision" class="py-24 bg-blue-trad text-center border-t border-white/5">
         <div class="max-w-3xl mx-auto px-6">
             <div class="text-gold text-6xl font-serif mb-4 leading-none">"</div>
             <h2 class="text-2xl md:text-3xl font-bold text-white mb-8 leading-relaxed">
                 디지털과 현장을 넘나드는 기획력으로,<br>
-                대한민국의 매력을 세계인의 <span class="text-gold">가장 가까운 일상</span>으로 만들겠습니다.
+                대한민국의 매력을 세계인의<br>
+                <span class="text-gold">가장 가까운 일상</span>으로 만들겠습니다.
             </h2>
             <div class="w-12 h-1 bg-red-trad mx-auto mb-8"></div>
-            <p class="text-slate-400 text-sm tracking-widest uppercase mb-8">2026 KOREAZ Supporter Candidate · Heebin Park</p>
-            <a href="mailto:your-email@example.com" class="inline-block bg-gold text-blue-trad font-bold px-8 py-4 rounded hover:bg-white transition duration-300">박희빈과 소통하기</a>
+            
+            <div class="space-y-2 mb-10">
+                <p class="text-slate-400 text-sm tracking-widest uppercase font-medium">
+                    2026 KOREAZ Supporter Candidate · Heebin Park
+                </p>
+                <p class="text-slate-500 text-[11px] leading-relaxed">
+                    © 2026. Heebin Park. All rights reserved.<br>
+                    본 포트폴리오 내의 모든 기획안, 영상 및 디자인 작업물에 대한 저작권은 박희빈에게 있으며, 무단 전재 및 재배포를 금합니다.
+                </p>
+            </div>
+
+            <a href="mailto:heebin0407@mju.ac.kr" class="inline-block bg-gold text-blue-trad font-bold px-8 py-4 rounded hover:bg-white transition duration-300">
+                박희빈과 소통하기
+            </a>
         </div>
     </footer>
 
